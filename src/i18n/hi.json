@@ -1,0 +1,137 @@
+{
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "appointments": "अपॉइंटमेंट",
+    "patients": "मरीज़",
+    "calls": "कॉल इतिहास",
+    "analytics": "विश्लेषण",
+    "ai": "AI सारांश",
+    "voice": "वॉइस एजेंट",
+    "calendar": "कैलेंडर",
+    "settings": "सेटिंग्स"
+  },
+  "topbar": {
+    "aiLive": "AI सक्रिय",
+    "erLine": "आपातकाल"
+  },
+  "dashboard": {
+    "title": "डैशबोर्ड",
+    "totalAppointments": "कुल अपॉइंटमेंट",
+    "scheduled": "निर्धारित / सक्रिय",
+    "cancelled": "रद्द",
+    "chatSessions": "चैट सत्र",
+    "uniquePatients": "अनोखे मरीज़",
+    "weeklyTrend": "साप्ताहिक अपॉइंटमेंट रुझान",
+    "thisWeek": "इस सप्ताह",
+    "deptMix": "विभाग मिश्रण",
+    "bySpecialty": "विशेषता के अनुसार",
+    "langAnalytics": "भाषा विश्लेषण",
+    "sessionDist": "सत्र वितरण",
+    "liveActivity": "लाइव गतिविधि फ़ीड",
+    "realtime": "वास्तविक समय",
+    "aiInsights": "AI-उत्पन्न अंतर्दृष्टि"
+  },
+  "patients": {
+    "title": "मरीज़ रजिस्ट्री",
+    "search": "मरीज़ खोजें…",
+    "export": "CSV निर्यात",
+    "age": "उम्र",
+    "followUp": "फ़ॉलो-अप",
+    "aiSummary": "AI सारांश",
+    "call": "कॉल करें",
+    "noResults": "कोई मरीज़ नहीं मिला।"
+  },
+  "ai": {
+    "title": "AI मरीज़ सारांशकर्ता",
+    "placeholder": "मरीज़ का फोन नंबर दर्ज करें…",
+    "generate": "सारांश बनाएं",
+    "generating": "बन रहा है…",
+    "readAloud": "ज़ोर से पढ़ें",
+    "stopReading": "पढ़ना बंद करें",
+    "allergies": "एलर्जी",
+    "conditions": "पुरानी बीमारियाँ",
+    "doctorNotes": "डॉक्टर के सुझाव",
+    "book": "अपॉइंटमेंट बुक",
+    "call": "मरीज़ को कॉल",
+    "loading": "AI मरीज़ का इतिहास पढ़ रही है…"
+  },
+  "voice": {
+    "title": "AI वॉइस एजेंट",
+    "subtitle": "Twilio · +1 252 769 4092",
+    "startMic": "माइक शुरू करें",
+    "stopMic": "माइक बंद करें",
+    "demoCall": "डेमो कॉल",
+    "stop": "रोकें",
+    "listening": "सुन रहा है…",
+    "speaking": "AI बोल रही है…",
+    "ready": "तैयार",
+    "transcript": "लाइव ट्रांसक्रिप्ट",
+    "transcriptSub": "वास्तविक समय ट्रांसक्रिप्शन",
+    "noTranscript": "माइक शुरू करें या डेमो कॉल दबाएं",
+    "aiAssistant": "AI सहायक",
+    "patient": "मरीज़"
+  },
+  "notifications": {
+    "title": "सूचनाएं",
+    "markAllRead": "सभी पढ़े गए",
+    "noNotifications": "कोई नई सूचना नहीं",
+    "appointment": "अपॉइंटमेंट",
+    "emergency": "आपातकाल",
+    "reminder": "अनुस्मारक",
+    "system": "सिस्टम"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "twilio": "Twilio कॉन्फ़िगरेशन",
+    "google": "Google एकीकरण",
+    "sheetsId": "Google Sheets ID",
+    "calendarId": "Google Calendar ID",
+    "apiKey": "Anthropic API कुंजी (वैकल्पिक)",
+    "save": "सेटिंग्स सहेजें",
+    "saved": "सहेजा गया!",
+    "reset": "रीसेट",
+    "accessibility": "सुगम्यता",
+    "highContrast": "उच्च कंट्रास्ट मोड",
+    "largeText": "बड़ा टेक्स्ट मोड",
+    "language": "इंटरफ़ेस भाषा"
+  },
+  "accessibility": {
+    "title": "सुगम्यता मोड",
+    "highContrast": "उच्च कंट्रास्ट",
+    "largeText": "बड़ा टेक्स्ट",
+    "enabled": "सक्षम",
+    "disabled": "अक्षम"
+  },
+  "landing": {
+    "tagline": "AI द्वारा संचालित · बहुभाषी · वास्तविक समय",
+    "headline": "AI क्लिनिकल असिस्टेंट जो",
+    "headlineAccent": "अस्पतालों को महाशक्ति देता है",
+    "subheadline": "अपॉइंटमेंट, रोगी सहायता, विश्लेषण के लिए वॉइस-पावर्ड बहुभाषी अस्पताल स्वचालन।",
+    "tryDemo": "लाइव डेमो देखें",
+    "call": "कॉल +1 252 769 4092",
+    "openDashboard": "डैशबोर्ड खोलें →",
+    "voiceLive": "AI वॉइस एजेंट · सक्रिय",
+    "features": {
+      "voice": { "title": "वॉइस AI", "desc": "प्राकृतिक बहुभाषी IVR" },
+      "lang": { "title": "3 भाषाएँ", "desc": "अंग्रेजी · हिंदी · कन्नड़" },
+      "booking": { "title": "स्मार्ट बुकिंग", "desc": "वॉइस द्वारा अपॉइंटमेंट" },
+      "summary": { "title": "AI सारांश", "desc": "डॉक्टरों के लिए मरीज़ इतिहास" },
+      "analytics": { "title": "विश्लेषण", "desc": "वास्तविक समय AI अंतर्दृष्टि" },
+      "emergency": { "title": "आपातकाल AI", "desc": "तत्काल पहचान और रूटिंग" }
+    }
+  },
+  "appointments": {
+    "today": "आज की अपॉइंटमेंट",
+    "confirmed": "पुष्टि की गई",
+    "cancellations": "रद्दीकरण",
+    "management": "अपॉइंटमेंट प्रबंधन",
+    "appointments": "अपॉइंटमेंट",
+    "search": "अपॉइंटमेंट खोजें…",
+    "export": "Excel निर्यात",
+    "new": "नई अपॉइंटमेंट"
+  },
+  "export": {
+    "patientsCsv": "मरीज़ CSV में निर्यात किए गए",
+    "appointmentsExcel": "अपॉइंटमेंट Excel में निर्यात किए गए"
+  }
+}

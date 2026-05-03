@@ -1,0 +1,339 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html, body, #root {
+    height: 100%;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #e2e8f0;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #cbd5e1;
+  }
+
+  input, textarea, select, button {
+    font-family: 'DM Sans', system-ui, sans-serif;
+  }
+
+  code, pre {
+    font-family: 'DM Mono', monospace;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-2xl border border-slate-100 shadow-card;
+  }
+
+  .card-hover {
+    @apply transition-all duration-200 hover:-translate-y-0.5 hover:shadow-card-hover;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-gradient-to-r from-teal to-teal-light
+           text-white font-semibold rounded-xl px-4 py-2 text-sm
+           shadow-teal-glow transition-all duration-200 hover:opacity-90
+           hover:-translate-y-px active:scale-95 cursor-pointer border-none;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 bg-transparent text-teal
+           font-semibold rounded-xl px-4 py-2 text-sm border border-teal
+           transition-all duration-200 hover:bg-teal/5 cursor-pointer;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 bg-transparent text-slate-500
+           font-medium rounded-xl px-3 py-2 text-sm border border-slate-200
+           transition-all duration-200 hover:bg-slate-50 cursor-pointer;
+  }
+
+  .input-base {
+    @apply w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm
+           text-slate-800 bg-white focus:outline-none focus:border-teal
+           transition-colors duration-150;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold;
+  }
+
+  .nav-item {
+    @apply flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium
+           transition-all duration-150 cursor-pointer w-full border-l-2
+           border-transparent text-slate-400;
+  }
+
+  .nav-item-active {
+    @apply bg-teal/20 text-teal-light border-l-teal;
+  }
+
+  .nav-item:hover:not(.nav-item-active) {
+    @apply bg-white/5 text-slate-300;
+  }
+
+  .section-title {
+    @apply text-sm font-bold text-slate-800;
+  }
+
+  .section-sub {
+    @apply text-xs text-slate-500 mt-0.5;
+  }
+
+  .kpi-card {
+    @apply card card-hover p-5 animate-fade-up;
+  }
+
+  .table-header {
+    @apply text-xs font-semibold text-slate-400 uppercase tracking-wider px-3 py-2.5;
+  }
+
+  .table-cell {
+    @apply px-3 py-3 text-sm;
+  }
+
+  .table-row {
+    @apply border-b border-slate-50 hover:bg-slate-50/60 transition-colors duration-100 cursor-pointer;
+  }
+
+  .status-dot {
+    @apply inline-block w-1.5 h-1.5 rounded-full mr-1.5;
+  }
+}
+
+/* Landing page hero gradient */
+.hero-gradient {
+  background: linear-gradient(160deg, #0a1628 0%, #0d2545 45%, #081830 100%);
+}
+
+/* Animated waveform bars */
+.wave-bar {
+  border-radius: 3px;
+  transform-origin: bottom;
+}
+
+/* Sidebar gradient */
+.sidebar-bg {
+  background: linear-gradient(180deg, #0a1628 0%, #0b1e3a 100%);
+}
+
+/* Teal glow text */
+.teal-gradient-text {
+  background: linear-gradient(90deg, #0ea5b0, #10d9a0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Custom tooltip */
+.recharts-tooltip-wrapper {
+  font-family: 'DM Sans', sans-serif !important;
+}
+
+/* Smooth page transitions */
+.page-enter {
+  animation: fadeUp 0.35s ease both;
+}
+
+/* ── ACCESSIBILITY MODES ─────────────────────────────────────── */
+
+/* High Contrast Mode */
+[data-high-contrast='true'] {
+  --hc-bg: #000000;
+  --hc-card: #111111;
+  --hc-text: #ffffff;
+  --hc-border: #ffffff;
+  --hc-muted: #cccccc;
+}
+
+[data-high-contrast='true'] body,
+[data-high-contrast='true'] #root {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+[data-high-contrast='true'] .card,
+[data-high-contrast='true'] .sidebar-bg {
+  background: #111111 !important;
+  border-color: #ffffff !important;
+}
+
+[data-high-contrast='true'] p,
+[data-high-contrast='true'] span,
+[data-high-contrast='true'] div {
+  color: inherit;
+}
+
+[data-high-contrast='true'] input,
+[data-high-contrast='true'] textarea {
+  background: #222 !important;
+  color: #fff !important;
+  border-color: #fff !important;
+}
+
+[data-high-contrast='true'] button {
+  outline: 2px solid #0ea5b0;
+  outline-offset: 2px;
+}
+
+/* Large Text Mode */
+[data-large-text='true'] body {
+  font-size: 18px !important;
+}
+
+[data-large-text='true'] .text-xs { font-size: 0.85rem !important; }
+[data-large-text='true'] .text-sm { font-size: 1rem !important; }
+[data-large-text='true'] .text-base { font-size: 1.15rem !important; }
+[data-large-text='true'] .text-lg { font-size: 1.3rem !important; }
+[data-large-text='true'] .text-xl { font-size: 1.5rem !important; }
+[data-large-text='true'] .text-2xl { font-size: 1.7rem !important; }
+[data-large-text='true'] .text-[10px] { font-size: 0.75rem !important; }
+[data-large-text='true'] .text-[11px] { font-size: 0.85rem !important; }
+[data-large-text='true'] .text-[9px] { font-size: 0.7rem !important; }
+
+[data-large-text='true'] .section-title { font-size: 1rem !important; }
+[data-large-text='true'] .section-sub { font-size: 0.85rem !important; }
+
+[data-large-text='true'] .nav-item { padding: 10px 12px !important; }
+[data-large-text='true'] .kpi-card { padding: 22px !important; }
+[data-large-text='true'] .table-cell { padding: 12px !important; font-size: 0.95rem !important; }
+
+/* Focus outlines for keyboard navigation */
+*:focus-visible {
+  outline: 2px solid #0ea5b0;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Screen reader only */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Skip to content */
+.skip-to-content {
+  position: absolute;
+  top: -100%;
+  left: 0;
+  z-index: 9999;
+  background: #0ea5b0;
+  color: white;
+  padding: 8px 16px;
+  font-weight: 700;
+  transition: top 0.1s;
+}
+.skip-to-content:focus {
+  top: 0;
+}
+
+/* ── APPOINTMENT BOOKING MODAL ───────────────────────────────── */
+.booking-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+/* ── VOICE WAVEFORM ──────────────────────────────────────────── */
+@keyframes voiceWave {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1); }
+}
+
+.voice-wave-bar,
+.wave-bar {
+  border-radius: 3px;
+  transform-origin: bottom;
+  transition: background 0.3s;
+}
+
+/* Active state: triggered by data-active attribute OR .active class */
+.voice-wave-bar.active,
+.wave-bar.active,
+[data-active='true'].wave-bar,
+[data-active='true'].voice-wave-bar {
+  animation: voiceWave var(--wave-dur, 0.6s) ease-in-out infinite;
+}
+
+/* ── DATE PICKER INPUT ───────────────────────────────────────── */
+input[type='date']::-webkit-calendar-picker-indicator {
+  filter: opacity(0.5);
+  cursor: pointer;
+}
+
+/* ── TABLE ROW HOVER ─────────────────────────────────────────── */
+.table-row-clickable {
+  cursor: pointer;
+  transition: background 0.1s;
+}
+.table-row-clickable:hover {
+  background: rgba(14, 165, 176, 0.04);
+}
+
+/* ── LOADING SPINNER ─────────────────────────────────────────── */
+@keyframes spinLoader {
+  to { transform: rotate(360deg); }
+}
+.spinner {
+  animation: spinLoader 0.9s linear infinite;
+  border-radius: 50%;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #e2e8f0;
+  border-top-color: #0ea5b0;
+}
+
+/* ── PULSE DOT ───────────────────────────────────────────────── */
+@keyframes pulseSoft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+/* ── TEAL GRADIENT TEXT ──────────────────────────────────────── */
+.teal-gradient-text {
+  background: linear-gradient(90deg, #0ea5b0, #10d9a0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── SIDEBAR BG ──────────────────────────────────────────────── */
+.sidebar-bg {
+  background: linear-gradient(180deg, #0a1628 0%, #0b1e3a 100%);
+}
+

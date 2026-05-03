@@ -1,0 +1,137 @@
+{
+  "nav": {
+    "dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "appointments": "ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್",
+    "patients": "ರೋಗಿಗಳು",
+    "calls": "ಕರೆ ಇತಿಹಾಸ",
+    "analytics": "ವಿಶ್ಲೇಷಣೆ",
+    "ai": "AI ಸಾರಾಂಶ",
+    "voice": "ವಾಯ್ಸ್ ಏಜೆಂಟ್",
+    "calendar": "ಕ್ಯಾಲೆಂಡರ್",
+    "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "topbar": {
+    "aiLive": "AI ಸಕ್ರಿಯ",
+    "erLine": "ತುರ್ತು"
+  },
+  "dashboard": {
+    "title": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "totalAppointments": "ಒಟ್ಟು ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್",
+    "scheduled": "ನಿಗದಿತ / ಸಕ್ರಿಯ",
+    "cancelled": "ರದ್ದಾಗಿದೆ",
+    "chatSessions": "ಚಾಟ್ ಸತ್ರಗಳು",
+    "uniquePatients": "ವಿಶಿಷ್ಟ ರೋಗಿಗಳು",
+    "weeklyTrend": "ಸಾಪ್ತಾಹಿಕ ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಪ್ರವೃತ್ತಿ",
+    "thisWeek": "ಈ ವಾರ",
+    "deptMix": "ವಿಭಾಗ ಮಿಶ್ರಣ",
+    "bySpecialty": "ವಿಶೇಷತೆಯ ಪ್ರಕಾರ",
+    "langAnalytics": "ಭಾಷಾ ವಿಶ್ಲೇಷಣೆ",
+    "sessionDist": "ಸತ್ರ ವಿತರಣೆ",
+    "liveActivity": "ಲೈವ್ ಚಟುವಟಿಕೆ ಫೀಡ್",
+    "realtime": "ನೈಜ ಸಮಯ",
+    "aiInsights": "AI-ಉತ್ಪಾದಿತ ಒಳನೋಟಗಳು"
+  },
+  "patients": {
+    "title": "ರೋಗಿ ನೋಂದಣಿ",
+    "search": "ರೋಗಿಗಳನ್ನು ಹುಡುಕಿ…",
+    "export": "CSV ರಫ್ತು",
+    "age": "ವಯಸ್ಸು",
+    "followUp": "ಫಾಲೋ-ಅಪ್",
+    "aiSummary": "AI ಸಾರಾಂಶ",
+    "call": "ಕರೆ ಮಾಡಿ",
+    "noResults": "ರೋಗಿಗಳು ಕಂಡುಬಂದಿಲ್ಲ."
+  },
+  "ai": {
+    "title": "AI ರೋಗಿ ಸಾರಾಂಶಕಾರ",
+    "placeholder": "ರೋಗಿಯ ಫೋನ್ ನಂಬರ್ ನಮೂದಿಸಿ…",
+    "generate": "ಸಾರಾಂಶ ರಚಿಸಿ",
+    "generating": "ರಚಿಸಲಾಗುತ್ತಿದೆ…",
+    "readAloud": "ಜೋರಾಗಿ ಓದಿ",
+    "stopReading": "ಓದುವುದನ್ನು ನಿಲ್ಲಿಸಿ",
+    "allergies": "ಅಲರ್ಜಿಗಳು",
+    "conditions": "ದೀರ್ಘಕಾಲಿಕ ಸ್ಥಿತಿಗಳು",
+    "doctorNotes": "ವೈದ್ಯರ ಸೂಚನೆಗಳು",
+    "book": "ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಬುಕ್",
+    "call": "ರೋಗಿಗೆ ಕರೆ",
+    "loading": "AI ರೋಗಿಯ ಇತಿಹಾಸ ಓದುತ್ತಿದೆ…"
+  },
+  "voice": {
+    "title": "AI ವಾಯ್ಸ್ ಏಜೆಂಟ್",
+    "subtitle": "Twilio · +1 252 769 4092",
+    "startMic": "ಮೈಕ್ ಪ್ರಾರಂಭಿಸಿ",
+    "stopMic": "ಮೈಕ್ ನಿಲ್ಲಿಸಿ",
+    "demoCall": "ಡೆಮೋ ಕರೆ",
+    "stop": "ನಿಲ್ಲಿಸಿ",
+    "listening": "ಕೇಳುತ್ತಿದೆ…",
+    "speaking": "AI ಮಾತನಾಡುತ್ತಿದೆ…",
+    "ready": "ಸಿದ್ಧ",
+    "transcript": "ಲೈವ್ ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್",
+    "transcriptSub": "ನೈಜ ಸಮಯ ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಷನ್",
+    "noTranscript": "ಮೈಕ್ ಪ್ರಾರಂಭಿಸಿ ಅಥವಾ ಡೆಮೋ ಕರೆ ಒತ್ತಿ",
+    "aiAssistant": "AI ಸಹಾಯಕ",
+    "patient": "ರೋಗಿ"
+  },
+  "notifications": {
+    "title": "ಅಧಿಸೂಚನೆಗಳು",
+    "markAllRead": "ಎಲ್ಲಾ ಓದಿದೆ",
+    "noNotifications": "ಹೊಸ ಅಧಿಸೂಚನೆಗಳಿಲ್ಲ",
+    "appointment": "ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್",
+    "emergency": "ತುರ್ತು",
+    "reminder": "ಜ್ಞಾಪಕ",
+    "system": "ಸಿಸ್ಟಮ್"
+  },
+  "settings": {
+    "title": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "twilio": "Twilio ಕಾನ್ಫಿಗರೇಶನ್",
+    "google": "Google ಏಕೀಕರಣ",
+    "sheetsId": "Google Sheets ID",
+    "calendarId": "Google Calendar ID",
+    "apiKey": "Anthropic API ಕೀ (ಐಚ್ಛಿಕ)",
+    "save": "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಿ",
+    "saved": "ಉಳಿಸಲಾಗಿದೆ!",
+    "reset": "ಮರುಹೊಂದಿಸಿ",
+    "accessibility": "ಪ್ರವೇಶಿಸುವಿಕೆ",
+    "highContrast": "ಹೈ ಕಾಂಟ್ರಾಸ್ಟ್ ಮೋಡ್",
+    "largeText": "ದೊಡ್ಡ ಪಠ್ಯ ಮೋಡ್",
+    "language": "ಇಂಟರ್‌ಫೇಸ್ ಭಾಷೆ"
+  },
+  "accessibility": {
+    "title": "ಪ್ರವೇಶಿಸುವಿಕೆ ಮೋಡ್",
+    "highContrast": "ಹೈ ಕಾಂಟ್ರಾಸ್ಟ್",
+    "largeText": "ದೊಡ್ಡ ಪಠ್ಯ",
+    "enabled": "ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ",
+    "disabled": "ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ"
+  },
+  "landing": {
+    "tagline": "AI ಚಾಲಿತ · ಬಹುಭಾಷಾ · ನೈಜ ಸಮಯ",
+    "headline": "AI ಕ್ಲಿನಿಕಲ್ ಸಹಾಯಕ ಅದು",
+    "headlineAccent": "ಆಸ್ಪತ್ರೆಗಳಿಗೆ ಮಹಾಶಕ್ತಿ ನೀಡುತ್ತದೆ",
+    "subheadline": "ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್, ರೋಗಿ ಬೆಂಬಲ, ವಿಶ್ಲೇಷಣೆಗಾಗಿ ವಾಯ್ಸ್-ಚಾಲಿತ ಬಹುಭಾಷಾ ಆಸ್ಪತ್ರೆ ಯಾಂತ್ರೀಕರಣ.",
+    "tryDemo": "ಲೈವ್ ಡೆಮೋ ಪ್ರಯತ್ನಿಸಿ",
+    "call": "ಕರೆ +1 252 769 4092",
+    "openDashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ತೆರೆಯಿರಿ →",
+    "voiceLive": "AI ವಾಯ್ಸ್ ಏಜೆಂಟ್ · ಸಕ್ರಿಯ",
+    "features": {
+      "voice": { "title": "ವಾಯ್ಸ್ AI", "desc": "ನೈಸರ್ಗಿಕ ಬಹುಭಾಷಾ IVR" },
+      "lang": { "title": "3 ಭಾಷೆಗಳು", "desc": "ಇಂಗ್ಲೀಷ್ · ಹಿಂದಿ · ಕನ್ನಡ" },
+      "booking": { "title": "ಸ್ಮಾರ್ಟ್ ಬುಕಿಂಗ್", "desc": "ವಾಯ್ಸ್ ಮೂಲಕ ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್" },
+      "summary": { "title": "AI ಸಾರಾಂಶ", "desc": "ವೈದ್ಯರಿಗಾಗಿ ರೋಗಿ ಇತಿಹಾಸ" },
+      "analytics": { "title": "ವಿಶ್ಲೇಷಣೆ", "desc": "ನೈಜ ಸಮಯ AI ಒಳನೋಟಗಳು" },
+      "emergency": { "title": "ತುರ್ತು AI", "desc": "ತ್ವರಿತ ಪತ್ತೆ ಮತ್ತು ರೂಟಿಂಗ್" }
+    }
+  },
+  "appointments": {
+    "today": "ಇಂದಿನ ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್‌ಗಳು",
+    "confirmed": "ದೃಢೀಕರಿಸಲಾಗಿದೆ",
+    "cancellations": "ರದ್ದುಗೊಳಿಸುವಿಕೆಗಳು",
+    "management": "ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ನಿರ್ವಹಣೆ",
+    "appointments": "ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್‌ಗಳು",
+    "search": "ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಹುಡುಕಿ…",
+    "export": "Excel ರಫ್ತು",
+    "new": "ಹೊಸ ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್"
+  },
+  "export": {
+    "patientsCsv": "ರೋಗಿಗಳನ್ನು CSV ಗೆ ರಫ್ತು ಮಾಡಲಾಗಿದೆ",
+    "appointmentsExcel": "ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್‌ಗಳನ್ನು Excel ಗೆ ರಫ್ತು ಮಾಡಲಾಗಿದೆ"
+  }
+}

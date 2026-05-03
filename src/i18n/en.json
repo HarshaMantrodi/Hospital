@@ -1,0 +1,137 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "appointments": "Appointments",
+    "patients": "Patients",
+    "calls": "Call History",
+    "analytics": "Analytics",
+    "ai": "AI Summary",
+    "voice": "Voice Agent",
+    "calendar": "Calendar",
+    "settings": "Settings"
+  },
+  "topbar": {
+    "aiLive": "AI LIVE",
+    "erLine": "ER Line"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "totalAppointments": "Total Appointments",
+    "scheduled": "Scheduled / Active",
+    "cancelled": "Cancelled",
+    "chatSessions": "Chat Sessions",
+    "uniquePatients": "Unique Patients",
+    "weeklyTrend": "Weekly Appointment Trends",
+    "thisWeek": "This week",
+    "deptMix": "Department Mix",
+    "bySpecialty": "By specialty",
+    "langAnalytics": "Language Analytics",
+    "sessionDist": "Session distribution",
+    "liveActivity": "Live Activity Feed",
+    "realtime": "Real-time",
+    "aiInsights": "AI-Generated Insights"
+  },
+  "patients": {
+    "title": "Patient Registry",
+    "search": "Search patients…",
+    "export": "Export CSV",
+    "age": "Age",
+    "followUp": "Follow-up",
+    "aiSummary": "AI Summary",
+    "call": "Call",
+    "noResults": "No patients found."
+  },
+  "ai": {
+    "title": "AI Patient Summarizer",
+    "placeholder": "Enter patient phone number…",
+    "generate": "Generate Summary",
+    "generating": "Generating…",
+    "readAloud": "Read Aloud",
+    "stopReading": "Stop Reading",
+    "allergies": "Allergies",
+    "conditions": "Chronic Conditions",
+    "doctorNotes": "Suggested Doctor Notes",
+    "book": "Book Appt",
+    "call": "Call Patient",
+    "loading": "AI is reading patient history…"
+  },
+  "voice": {
+    "title": "AI Voice Agent",
+    "subtitle": "Twilio · +1 252 769 4092",
+    "startMic": "Start Mic",
+    "stopMic": "Stop Mic",
+    "demoCall": "Demo Call",
+    "stop": "Stop",
+    "listening": "Listening…",
+    "speaking": "AI Speaking…",
+    "ready": "Ready",
+    "transcript": "Live Transcript",
+    "transcriptSub": "Real-time transcription",
+    "noTranscript": "Press Start Mic or Demo Call",
+    "aiAssistant": "AI Assistant",
+    "patient": "Patient"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "markAllRead": "Mark all read",
+    "noNotifications": "No new notifications",
+    "appointment": "Appointment",
+    "emergency": "Emergency",
+    "reminder": "Reminder",
+    "system": "System"
+  },
+  "settings": {
+    "title": "Settings",
+    "twilio": "Twilio Configuration",
+    "google": "Google Integrations",
+    "sheetsId": "Google Sheets ID",
+    "calendarId": "Google Calendar ID",
+    "apiKey": "Anthropic API Key (Optional)",
+    "save": "Save Settings",
+    "saved": "Saved!",
+    "reset": "Reset",
+    "accessibility": "Accessibility",
+    "highContrast": "High Contrast Mode",
+    "largeText": "Large Text Mode",
+    "language": "Interface Language"
+  },
+  "accessibility": {
+    "title": "Accessibility Mode",
+    "highContrast": "High Contrast",
+    "largeText": "Large Text",
+    "enabled": "Enabled",
+    "disabled": "Disabled"
+  },
+  "landing": {
+    "tagline": "Powered by AI · Multilingual · Real-time",
+    "headline": "The AI Clinical Assistant That",
+    "headlineAccent": "Gives Hospitals a Superpower",
+    "subheadline": "Voice-powered multilingual hospital automation for appointments, patient support, analytics, and AI-assisted healthcare workflows.",
+    "tryDemo": "Try Live Demo",
+    "call": "Call +1 252 769 4092",
+    "openDashboard": "Open Dashboard →",
+    "voiceLive": "AI Voice Agent · LIVE",
+    "features": {
+      "voice": { "title": "Voice AI", "desc": "Natural multilingual IVR via +1 252 769 4092" },
+      "lang": { "title": "3 Languages", "desc": "English · Hindi · Kannada" },
+      "booking": { "title": "Smart Booking", "desc": "Full appointment lifecycle by voice" },
+      "summary": { "title": "AI Summaries", "desc": "Patient history for doctors" },
+      "analytics": { "title": "Analytics", "desc": "Real-time AI-generated insights" },
+      "emergency": { "title": "Emergency AI", "desc": "Instant detection and routing" }
+    }
+  },
+  "appointments": {
+    "today": "Today's Appointments",
+    "confirmed": "Confirmed",
+    "cancellations": "Cancellations",
+    "management": "Appointment Management",
+    "appointments": "appointments",
+    "search": "Search appointments…",
+    "export": "Export Excel",
+    "new": "New Appointment"
+  },
+  "export": {
+    "patientsCsv": "Patients exported to CSV",
+    "appointmentsExcel": "Appointments exported to Excel"
+  }
+}
