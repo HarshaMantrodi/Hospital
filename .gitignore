@@ -1,6 +1,11 @@
 node_modules/
 dist/
 .vite/
+.venv/
+venv/
 .env
-__pycache__/
 *.pyc
+__pycache__/
+*.db
+*.log
+.DS_Store

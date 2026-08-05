@@ -35,21 +35,21 @@ function InputField({ label, icon: Icon, error, children }) {
   )
 }
 
-export default function BookingModal({ onClose, prefillPatient = null }) {
+export default function BookingModal({ onClose, prefillPatient = null, prefillDate = null, prefillTime = null }) {
   const { showToast, addNotification } = useApp()
   const { t } = useTranslation()
 
-  const [step, setStep] = useState(1) // 1=details, 2=schedule, 3=confirm, 4=success
+  const [step, setStep] = useState(1)
   const [loading, setLoading] = useState(false)
   const [errors, setErrors] = useState({})
 
   const [form, setForm] = useState({
-    name: prefillPatient?.name || '',
-    phone: prefillPatient?.phone || '',
-    dept: '',
-    dateRaw: '',
-    time: '',
-    reason: '',
+    name:    prefillPatient?.name  || '',
+    phone:   prefillPatient?.phone || '',
+    dept:    '',
+    dateRaw: prefillDate || '',
+    time:    prefillTime || '',
+    reason:  '',
   })
 
   // Natural date parsing state

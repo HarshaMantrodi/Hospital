@@ -120,6 +120,23 @@
       "emergency": { "title": "Emergency AI", "desc": "Instant detection and routing" }
     }
   },
+  "calls": {
+    "total":       "Total Calls",
+    "booked":      "Appointments Booked",
+    "emergency":   "Emergencies",
+    "avgDuration": "Avg Duration",
+    "history":     "Call History"
+  },
+  "analytics": {
+    "bookingRate":     "Booking Rate",
+    "avgMsgs":         "Avg Msgs / Session",
+    "cancellationRate":"Cancellation Rate",
+    "multilingualRate":"Multilingual Rate",
+    "peakHours":       "Peak Call Hours",
+    "callVolume":      "Incoming call volume by hour",
+    "apptTrend":       "Appointment Trend",
+    "langUsage":       "Language Usage"
+  },
   "appointments": {
     "today": "Today's Appointments",
     "confirmed": "Confirmed",

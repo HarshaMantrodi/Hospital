@@ -120,6 +120,23 @@
       "emergency": { "title": "ತುರ್ತು AI", "desc": "ತ್ವರಿತ ಪತ್ತೆ ಮತ್ತು ರೂಟಿಂಗ್" }
     }
   },
+  "calls": {
+    "total":       "ಒಟ್ಟು ಕರೆಗಳು",
+    "booked":      "ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಬುಕ್ ಆಗಿದೆ",
+    "emergency":   "ತುರ್ತು ಪರಿಸ್ಥಿತಿ",
+    "avgDuration": "ಸರಾಸರಿ ಅವಧಿ",
+    "history":     "ಕರೆ ಇತಿಹಾಸ"
+  },
+  "analytics": {
+    "bookingRate":     "ಬುಕಿಂಗ್ ದರ",
+    "avgMsgs":         "ಸರಾಸರಿ ಸಂದೇಶ / ಅಧಿವೇಶನ",
+    "cancellationRate":"ರದ್ದು ದರ",
+    "multilingualRate":"ಬಹುಭಾಷಾ ದರ",
+    "peakHours":       "ಉತ್ತುಂಗ ಕರೆ ಸಮಯ",
+    "callVolume":      "ಗಂಟೆಯ ಪ್ರಕಾರ ಕರೆ ಪ್ರಮಾಣ",
+    "apptTrend":       "ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಪ್ರವೃತ್ತಿ",
+    "langUsage":       "ಭಾಷೆ ಬಳಕೆ"
+  },
   "appointments": {
     "today": "ಇಂದಿನ ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್‌ಗಳು",
     "confirmed": "ದೃಢೀಕರಿಸಲಾಗಿದೆ",

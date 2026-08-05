@@ -120,6 +120,23 @@
       "emergency": { "title": "आपातकाल AI", "desc": "तत्काल पहचान और रूटिंग" }
     }
   },
+  "calls": {
+    "total":       "कुल कॉल",
+    "booked":      "बुक की गई अपॉइंटमेंट",
+    "emergency":   "आपातकाल",
+    "avgDuration": "औसत अवधि",
+    "history":     "कॉल इतिहास"
+  },
+  "analytics": {
+    "bookingRate":     "बुकिंग दर",
+    "avgMsgs":         "औसत संदेश / सत्र",
+    "cancellationRate":"रद्दीकरण दर",
+    "multilingualRate":"बहुभाषी दर",
+    "peakHours":       "व्यस्त समय",
+    "callVolume":      "घंटे के अनुसार कॉल संख्या",
+    "apptTrend":       "अपॉइंटमेंट रुझान",
+    "langUsage":       "भाषा उपयोग"
+  },
   "appointments": {
     "today": "आज की अपॉइंटमेंट",
     "confirmed": "पुष्टि की गई",
